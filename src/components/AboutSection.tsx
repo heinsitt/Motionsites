@@ -9,7 +9,7 @@ interface AboutSectionProps {
 }
 
 const ABOUT_BIO =
-  "With more than five years of experience in design, i focus on branding, web design, and user experience, i truly enjoy working with businesses that aim to stand out and present their best image. Let's build something incredible together!";
+  "As a DevOps Engineer, I focus on cloud infrastructure, Kubernetes orchestration, CI/CD automation, and resilient observability pipelines. I enjoy helping engineering teams ship faster with reliable, scalable, and secure production systems. Let's build something rock-solid together!";
 
 export function AboutSection({ onOpenContact }: AboutSectionProps) {
   return (
